@@ -1,5 +1,6 @@
-# Welcome to my project
+# \# Ласкаво просимо до документації Калькулятора!
 
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+# 
 
-Its the best site about ducks!
+# Це головна сторінка нашого проєкту. Тут ви знайдете всю необхідну інформацію для роботи з нашим інструментом.
+
